@@ -1,0 +1,161 @@
+{
+  "added": [
+    {
+      "code": "63-1652-96",
+      "name": "業務用トイレットペーパー シングル 65m×100個 N103J"
+    },
+    {
+      "code": "4-2224-11",
+      "name": "オールプラスチックディスポシリンジ 1mL"
+    },
+    {
+      "code": "2-4031-12",
+      "name": "オールプラスチックディスポシリンジ 3mL"
+    },
+    {
+      "code": "60-4416-60",
+      "name": "オールプラスチックディスポシリンジ 6mL"
+    },
+    {
+      "code": "",
+      "name": "NMRサンプルチューブスーパーグレード(Sクラス)"
+    },
+    {
+      "code": "6-363-02",
+      "name": "2連球ゴム"
+    },
+    {
+      "code": "5-115-04",
+      "name": "マイティバイアル 5mL 100本入 透明 No.1"
+    },
+    {
+      "code": "65-6846-64",
+      "name": "フィルターチューブ（両端オス）20FT-2 15/25"
+    }
+  ],
+  "updated": [
+    {
+      "code": "9-851-04",
+      "name": "ラボランサンプル管瓶 No.2 5mL",
+      "from": {
+        "id": "",
+        "category": "サンプル管瓶",
+        "name": "ラボランサンプル管瓶 No.2 (5mL)",
+        "code": "9-851-04",
+        "vendor": "アズワン",
+        "package": "",
+        "priceYen": 6300,
+        "priceText": "¥6,300（110本）",
+        "defaultQuantity": 1,
+        "notes": "",
+        "orderText": "ラボランサンプル管瓶 No.2 (5mL)、9-851-04、アズワン、￥6300(110本)",
+        "source": "Excel"
+      },
+      "to": {
+        "id": "",
+        "category": "サンプル管瓶",
+        "name": "ラボランサンプル管瓶 No.2 5mL",
+        "code": "9-851-04",
+        "vendor": "アズワン",
+        "package": "110本",
+        "priceYen": 8400,
+        "priceText": "¥8,400",
+        "defaultQuantity": 1,
+        "notes": "",
+        "orderText": "ラボランサンプル管瓶 No.2 5mL、9-851-04、アズワン、¥8,400",
+        "source": "Excel + 追加更新"
+      }
+    }
+  ],
+  "syringeReplacement": {
+    "date": "2026-06-27",
+    "removed": [
+      {
+        "code": "2-4031-01",
+        "name": "オールプラスチックディスポシリンジ 3mL (中口)"
+      },
+      {
+        "code": "2-4031-02",
+        "name": "オールプラスチックディスポシリンジ 6mL (横口)"
+      },
+      {
+        "code": "4-2224-11",
+        "name": "オールプラスチックディスポシリンジ 1mL"
+      },
+      {
+        "code": "2-4031-12",
+        "name": "オールプラスチックディスポシリンジ 3mL"
+      },
+      {
+        "code": "60-4416-60",
+        "name": "オールプラスチックディスポシリンジ 6mL"
+      }
+    ],
+    "added": [
+      {
+        "code": "2-4431-42",
+        "name": "オールプラスチックスディスポシリンジ ルアースリップ 6mL",
+        "priceText": "¥9,800（税抜）",
+        "sourceUrl": "https://axel.as-1.co.jp/asone/d/2-4431-42/"
+      },
+      {
+        "code": "54-0005-07",
+        "name": "オールプラスチックスディスポシリンジ ルアースリップ（チップ）2.5mL",
+        "priceText": "¥8,000（税抜）",
+        "sourceUrl": "https://axel.as-1.co.jp/asone/d/54-0005-07/"
+      },
+      {
+        "code": "2-4331-20",
+        "name": "オールプラスチックスディスポシリンジ ルアースリップ 1mL",
+        "priceText": "¥7,200（税抜）",
+        "sourceUrl": "https://axel.as-1.co.jp/asone/d/2-4331-20/"
+      },
+      {
+        "code": "4-2224-11",
+        "name": "オールプラスチックディスポシリンジ（個包装・滅菌済み）LS-1 1mL",
+        "priceText": "¥4,700（税抜）",
+        "sourceUrl": "https://axel.as-1.co.jp/asone/d/4-2224-11/"
+      }
+    ],
+    "note": "プラスチック系ディスポシリンジは指定URLの4件だけ残す形に更新。54-0005-07はAXEL掲載上2.5mL。"
+  },
+  "washBottleAddition": {
+    "date": "2026-06-27",
+    "sourceUrl": "https://axel.as-1.co.jp/asone/d/65-5688-68/",
+    "added": [
+      {
+        "solvent": "アセトン",
+        "color": "レッド",
+        "code": "65-5688-77",
+        "name": "NT洗浄瓶BⅡ レッド 500mL 12本入",
+        "priceText": "¥5,280（税抜）",
+        "sourceUrl": "https://axel.as-1.co.jp/asone/d/65-5688-77/"
+      },
+      {
+        "solvent": "ヘキサン",
+        "color": "レモンイエロー",
+        "code": "65-5688-79",
+        "name": "NT洗浄瓶BⅡ レモンイエロー 500mL 12本入",
+        "priceText": "¥5,280（税抜）",
+        "sourceUrl": "https://axel.as-1.co.jp/asone/d/65-5688-79/"
+      },
+      {
+        "solvent": "塩化メチレン",
+        "color": "レッドバイオレット",
+        "code": "65-5688-78",
+        "name": "NT洗浄瓶BⅡ レッドバイオレット 500mL 12本入",
+        "priceText": "¥5,280（税抜）",
+        "sourceUrl": "https://axel.as-1.co.jp/asone/d/65-5688-78/"
+      },
+      {
+        "solvent": "メタノール",
+        "color": "コバルトブルー",
+        "code": "65-5688-70",
+        "name": "NT洗浄瓶BⅡ コバルトブルー 500mL 12本入",
+        "priceText": "¥5,280（税抜）",
+        "sourceUrl": "https://axel.as-1.co.jp/asone/d/65-5688-70/"
+      }
+    ],
+    "note": "指定URLはオレンジイエロー品だが、同ページのバリエーションから指定色4件を追加。AXELには基本的に水用で有機溶剤等の使用は避ける旨の注意あり。"
+  }
+}

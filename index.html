@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>研究室消耗品リスト</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Lab Consumables</p>
+      <h1>研究室消耗品リスト</h1>
+      <p class="lead">よく発注する消耗品を検索・絞り込み・発注メモ化できます。データは <code>data/consumables.json</code> で管理します。</p>
+    </div>
+    <div class="hero-actions">
+      <button id="copySelectedBtn" class="primary">発注リストをコピー</button>
+      <button id="downloadOrderBtn">CSV出力</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="stats" aria-label="summary">
+      <article><span id="totalCount">0</span><small>登録品目</small></article>
+      <article><span id="visibleCount">0</span><small>表示中</small></article>
+      <article><span id="selectedCount">0</span><small>発注候補</small></article>
+      <article><span id="selectedTotal">¥0</span><small>概算合計</small></article>
+    </section>
+
+    <section class="panel controls">
+      <label class="search-box">
+        <span>検索</span>
+        <input id="searchInput" type="search" placeholder="品名・品番・会社・カテゴリで検索" autocomplete="off" />
+      </label>
+      <label>
+        <span>カテゴリ</span>
+        <select id="categoryFilter"><option value="">すべて</option></select>
+      </label>
+      <label>
+        <span>会社</span>
+        <select id="vendorFilter"><option value="">すべて</option></select>
+      </label>
+      <label>
+        <span>並び替え</span>
+        <select id="sortSelect">
+          <option value="category">カテゴリ順</option>
+          <option value="name">品名順</option>
+          <option value="vendor">会社順</option>
+          <option value="priceDesc">価格 高い順</option>
+          <option value="priceAsc">価格 安い順</option>
+        </select>
+      </label>
+      <button id="resetBtn" class="ghost">リセット</button>
+    </section>
+
+    <section id="selectedPanel" class="panel selected-panel hidden">
+      <div class="section-title">
+        <h2>発注候補</h2>
+        <button id="clearSelectedBtn" class="ghost danger">候補をクリア</button>
+      </div>
+      <div id="selectedList" class="selected-list"></div>
+    </section>
+
+    <section class="panel add-panel">
+      <details>
+        <summary>新しい消耗品を一時追加する / JSONを書き出す</summary>
+        <p class="hint">ここで追加したデータはブラウザ内に保存されます。正式に反映するには「全データJSONを保存」して <code>data/consumables.json</code> を置き換えてください。</p>
+        <form id="addForm" class="add-form">
+          <label><span>カテゴリ</span><input name="category" required placeholder="例：シリンジ"></label>
+          <label><span>品名</span><input name="name" required placeholder="例：オールプラスチックディスポシリンジ 10mL"></label>
+          <label><span>品番</span><input name="code" placeholder="例：2-4031-xx"></label>
+          <label><span>会社</span><input name="vendor" placeholder="例：アズワン"></label>
+          <label><span>包装・規格</span><input name="package" placeholder="例：100本入"></label>
+          <label><span>価格</span><input name="priceText" placeholder="例：¥5,100"></label>
+          <label><span>個数</span><input name="defaultQuantity" type="number" min="1" value="1"></label>
+          <label class="wide"><span>商品URL</span><input name="sourceUrl" type="url" placeholder="例：https://axel.as-1.co.jp/asone/d/.../"></label>
+          <label class="wide"><span>備考</span><input name="notes" placeholder="購入時の注意など"></label>
+          <div class="form-actions">
+            <button type="submit" class="primary">一時追加</button>
+            <button type="button" id="downloadDataBtn">全データJSONを保存</button>
+            <button type="button" id="clearLocalBtn" class="ghost danger">一時追加を削除</button>
+          </div>
+        </form>
+      </details>
+    </section>
+
+    <section class="table-wrap panel">
+      <table>
+        <thead>
+          <tr>
+            <th class="check-col">発注</th>
+            <th>カテゴリ</th>
+            <th>品名</th>
+            <th>品番</th>
+            <th>会社</th>
+            <th>包装</th>
+            <th>価格</th>
+            <th>個数</th>
+            <th>備考</th>
+          </tr>
+        </thead>
+        <tbody id="itemsBody"></tbody>
+      </table>
+      <p id="emptyState" class="empty hidden">該当する消耗品がありません。</p>
+    </section>
+  </main>
+
+  <template id="rowTemplate">
+    <tr>
+      <td class="check-col"><input class="select-item" type="checkbox" aria-label="発注候補に追加"></td>
+      <td data-label="カテゴリ"><span class="badge category"></span></td>
+      <td data-label="品名" class="item-name"></td>
+      <td data-label="品番" class="code"></td>
+      <td data-label="会社" class="vendor"></td>
+      <td data-label="包装" class="package"></td>
+      <td data-label="価格" class="price"></td>
+      <td data-label="個数"><input class="qty" type="number" min="1"></td>
+      <td data-label="備考" class="notes"></td>
+    </tr>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
